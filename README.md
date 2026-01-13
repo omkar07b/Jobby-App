@@ -1,4 +1,4 @@
-In this project, let's build a **Jobby App** by applying the concepts we have learned till now.
+[Click for demo](https://omkarbjobbyapp.ccbp.tech/login)
 
 ### Refer to videos below:
 
